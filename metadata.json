@@ -1,0 +1,7 @@
+{
+  "name": "FooDoo - Hyperlocal Delivery",
+  "description": "A production-ready hyperlocal delivery super-app optimized for small towns. Features role-based access for Customers, Merchants, Riders, and Admins with offline-first design principles.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
